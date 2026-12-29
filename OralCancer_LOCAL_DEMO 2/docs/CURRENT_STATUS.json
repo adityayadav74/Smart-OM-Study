@@ -1,0 +1,36 @@
+{
+  "smart_provisional_four_class_model": true,
+  "smart_provisional_four_class_metrics": true,
+  "smart_category_holdout_results": true,
+  "smart_repeated_seeds_completed": 3,
+  "matched_subset_classification": true,
+  "me_mosa_diagnosis_holdout_results": false,
+  "me_mosa_repeated_seeds_completed": 0,
+  "external_smart_to_memosa_results": false,
+  "source_code_present": true,
+  "notebook_saved_to_drive": true,
+  "legacy_folders_detected": [
+    {
+      "folder": "/content/drive/MyDrive/OralCancer_BE_Provisional_v3",
+      "exists": true,
+      "four_class_metrics": true,
+      "checkpoint": true
+    },
+    {
+      "folder": "/content/drive/MyDrive/OralCancer_Research_Verified_v2",
+      "exists": true,
+      "four_class_metrics": false,
+      "checkpoint": false
+    },
+    {
+      "folder": "/content/drive/MyDrive/OralCancer_OpenSet_BE",
+      "exists": true,
+      "four_class_metrics": true,
+      "checkpoint": true
+    }
+  ],
+  "inventory_files_count": 286,
+  "clinical_validation": false,
+  "publication_ready_automatically": false,
+  "warning": "Patient IDs for all SMART cancer examples are unverified; SMART broad-category holdout is NOT diagnosis-level. MeMoSA requires approved labels, patient provenance, and valid experimental review. Never claim publication is guaranteed."
+}

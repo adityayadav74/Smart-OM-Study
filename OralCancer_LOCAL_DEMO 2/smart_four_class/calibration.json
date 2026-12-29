@@ -1,0 +1,30 @@
+{
+  "classes": [
+    "Normal",
+    "Variation from Normal",
+    "OPMD",
+    "Oral Cancer"
+  ],
+  "thresholds": {
+    "msp": 0.5387638211250305,
+    "energy": -1.4014766216278076,
+    "distance": 0.33355066180229187,
+    "fusion": 0.992217481136322
+  },
+  "normalization": {
+    "msp": {
+      "median": 0.09580016136169434,
+      "scale": 0.2774776816368103
+    },
+    "energy": {
+      "median": -2.8631670475006104,
+      "scale": 1.718834638595581
+    },
+    "distance": {
+      "median": 0.1997341513633728,
+      "scale": 0.07396179437637329
+    }
+  },
+  "known_acceptance": 0.95,
+  "threshold_source": "known validation images ONLY; not unknown test labels"
+}
